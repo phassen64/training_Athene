@@ -15,11 +15,12 @@ https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Unternehmen_der_Welt
     Umsatz	12,2 Mrd. USD 
     Brian Chesky (CEO)    
     https://de.wikipedia.org/wiki/Airbnb
+    https://de.wikipedia.org/wiki/Brian_Chesky
     https://www.airbnb.de/
 
 +   Amazon
     Gründung	5. Juli 1994
-    Sitz	Seattle, Washington USA
+    Sitz:   Seattle, Washington USA
     Leitung	Jeff Bezos
     https://de.wikipedia.org/wiki/Jeff_Bezos    * founder 
     Mitarbeiterzahl	1.576.000 (2025)[2]
@@ -30,15 +31,30 @@ https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Unternehmen_der_Welt
 +   Apple 
     Mitarbeiterzahl	167.000 (VZÄ 2026)[1]
     Umsatz	479 Mrd. USD (2026)[1]
-    Sitz    Cupertino   
+    Sitz:   Cupertino, Kalifornien, USA
     https://de.wikipedia.org/wiki/Apple
     https://de.wikipedia.org/wiki/Steve_Jobs    * founder 
     https://de.wikipedia.org/wiki/Steve_Wozniak * founder 
     https://de.wikipedia.org/wiki/Ron_Wayne     * founder
     https://www.apple.com/
 
++   BlueScope Steel 
+    Sitz:   Melbourne,  Australien
+    Mitarbeiterzahl	17.063
+    Umsatz	9,3 Mrd
+    https://de.wikipedia.org/wiki/BlueScope_Steel
+    https://www.bluescopesteel.com.au/
+
++   Doordash
+    https://www.doordash.com/
+    https://de.wikipedia.org/wiki/DoorDash
+    Sitz	San Francisco, Kalifornien USA
+    Mitarbeiterzahl	23.700 (2024)
+    Umsatz	13,72 Mrd. USD (2025)
+    Tony Xu (CEO)
+   
 +   Google LLC 
-    Sitz	Mountain View, Kalifornien USA 
+    Sitz:   Mountain View, Kalifornien USA 
     Leitung	Sundar Pichai (CEO)
     Mitarbeiterzahl	183.323
     Umsatz	350 Mrd. USD (2024)
@@ -48,23 +64,37 @@ https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Unternehmen_der_Welt
     https://de.wikipedia.org/wiki/Google_LLC
     https://about.google/
 
++   IBM 
+    Number of employees	264,300 (2025)
+    Sitz:   	Armonk, New York
+    Mitarbeiterzahl	300.000 
+    Umsatz	67,5 Mrd. USD (2025)    
+    Leitung	Arvind Krishna (CEO)
+    https://de.wikipedia.org/wiki/IBM
+    https://de.wikipedia.org/wiki/Arvind_Krishna    * CEO
+    https://en.wikipedia.org/wiki/George_Winthrop_Fairchild * founder
+    https://www.ibm.com/us-en
+    
 +   Microsoft 
-    Sitz 	Redmond, Washington USA
+    Sitz:   Redmond, Washington USA
+    Mitarbeiterzahl	228.000
     Umsatz	281,7 Mrd. USD
     Leitung   Satya Nadella CEO
-    Mitarbeiterzahl	228.000
     https://de.wikipedia.org/wiki/Bill_Gates    * founder 
     https://de.wikipedia.org/wiki/Microsoft
     https://www.microsoft.com/de-de/
 
 +   Netflix
+    Sitz:   Los Gatos, Kalifornien, USA
     Mitarbeiterzahl	16.000   
     Umsatz	45,2 Mrd. USD    
+    https://de.wikipedia.org/wiki/Reed_Hastings * founder
+    https://de.wikipedia.org/wiki/Marc_Randolph * founder
     https://de.wikipedia.org/wiki/Netflix
     https://www.netflix.com/
 
-
 +   NVidia
+    Sitz:   Santa Clara, Kalifornien,  USA
     Mitarbeiterzahl	42.000 (2026)[2]
     Umsatz 	216 Mrd. US-Dollar (GJ 2025/26)[2]
     https://de.wikipedia.org/wiki/Jen-Hsun_Huang    * CEO
@@ -72,45 +102,78 @@ https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Unternehmen_der_Welt
     https://www.nvidia.com/de-de/
     
 +   SAP 
-    https://de.wikipedia.org/wiki/SAP
+	Sitz:   Walldorf,  Deutschland
     Mitarbeiterzahl	111.397 
     Umsatz	36,8 Mrd. Euro (2025)[1]
     founder:
     https://de.wikipedia.org/wiki/Claus_Wellenreuther * founder
     CEO:
+    https://de.wikipedia.org/wiki/SAP
     https://de.wikipedia.org/wiki/Christian_Klein_(Manager) * CEO
     https://www.sap.com/germany/index.html
 
 +   Siemens
+    Sitz:   Berlin und München, Deutschland
     Mitarbeiterzahl	318.000 (2025)[2][3]
     Umsatz	78,9 Mrd. Euro (2025)[2]
+    https://de.wikipedia.org/wiki/Werner_von_Siemens    *   founder
+    https://de.wikipedia.org/wiki/Johann_Georg_Halske   *   founder
     https://de.wikipedia.org/wiki/Siemens
     https://de.wikipedia.org/wiki/Roland_Busch * CEO
     https://www.siemens.com/en-us/
     
 +   Telekom 
-    https://de.wikipedia.org/wiki/Deutsche_Telekom
+    Sitz:   Bonn,  Deutschland
     Mitarbeiterzahl	198.079 (31. Dez. 2025)[2]
     Umsatz	119,1 Mrd. Euro (2025)
+    https://de.wikipedia.org/wiki/Deutsche_Telekom
     https://de.wikipedia.org/wiki/Timotheus_H%C3%B6ttges * CEO
     https://www.telekom.com/de
 
 +   Tesla 
-    https://de.wikipedia.org/wiki/Tesla,_Inc.
     Sitz: Austin, Texas
     Mitarbeiterzahl	125.665 (31.12.2024)[1]
     Umsatz 97,690 Mrd. US-Dollar (2024)[1]
+    https://de.wikipedia.org/wiki/Elon_Musk * CEO
+    https://de.wikipedia.org/wiki/Tesla,_Inc.
     https://www.tesla.com/
+
++   Thomas Reuters
+    Number of employees	27,100 (2025)[2]
+    Net income	Decrease US$1.50 billion (2025)
+    Steve Hasker    (president and CEO)   
+    David Thomson, 3rd Baron Thomson of Fleet * chairman / founder
+    https://en.wikipedia.org/wiki/David_Thomson,_3rd_Baron_Thomson_of_Fleet
+    https://en.wikipedia.org/wiki/Thomson_Reuters
+    https://www.thomsonreuters.com/en
+
++   SpaceX 
+    https://de.wikipedia.org/wiki/Elon_Musk * CEO
+    https://de.wikipedia.org/wiki/SpaceX
+    Mitarbeiterzahl	> 22.000 
+    Umsatz	15,5 Mrd. US-Dollar 
+    Sitz	Starbase, Texas, USA
     
++   Uber 
+    Sitz:   San Francisco, USA
+    Mitarbeiterzahl	31.100
+    Umsatz	44 Mrd. US-Dollar (2024)[2]
+    Leitung	Dara Khosrowshahi (CEO)
+    https://de.wikipedia.org/wiki/Dara_Khosrowshahi
+    https://de.wikipedia.org/wiki/Uber_(Unternehmen)
+    https://www.uber.com/de/en/
+
 +   VW
-    https://de.wikipedia.org/wiki/Volkswagen_AG    
-    CEO Oliver Blume
+    Sitz:   Wolfsburg, Deutschland
     Mitarbeiterzahl	662.900 
     Umsatz	321,9 Mrd
+    CEO Oliver Blume
     https://de.wikipedia.org/wiki/Oliver_Blume_(Manager) * CEO
+    https://de.wikipedia.org/wiki/Volkswagen_AG    
     https://www.volkswagen-group.com/de
 
 +   Walmarkt 
+    Sitz:   Bentonville, Arkansas, USA
     https://de.wikipedia.org/wiki/Walmart
     Mitarbeiterzahl	2.100.000 (GJ 2025/26)[2]   
     Umsatz: 713,163 Mrd. USD (GJ 2025/26)[2]

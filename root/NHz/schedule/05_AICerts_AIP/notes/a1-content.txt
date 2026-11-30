@@ -85,7 +85,7 @@
     m:  [7.6]   Case Studies
 
 
-•   Module 8: Retrieval-Augmented Generation (RAG)
+•   Module 8: Retrieval-Augmented{"vermehrt"} Generation (RAG)
 
     m:  [8.1]   RAG Architecture and Components
     m:  [8.2]   Vector Databases and Embeddings
@@ -3536,6 +3536,7 @@ This module covers:
         https://www.youtube.com/watch?v=mzkHGEyAPEw
    
 +   Figure 4.3: Key Features of Amazon SageMaker
+    https://aws.amazon.com/de/sagemaker/ai/
 
     The image represents key features of 
         Amazon SageMaker:
@@ -4336,6 +4337,14 @@ Module 5: Generative AI and LLM Models
 === m:  [5.1]   Transformer Architecture, Attention Mechanism, and Tokenization
 === v:  [5.1]   Transformer
 
+    https://www.ibm.com/think/topics/transformer-model
+    The transformer model is a type of neural network architecture 
+        that excels at processing sequential data, 
+        most prominently associated with large language models (LLMs). 
+    Transformer models have also achieved elite performance in 
+        other fields of artificial intelligence (AI), 
+    such as computer vision, 
+    speech recognition and time series forecasting.
 
     This module covers:
 
@@ -4633,6 +4642,8 @@ $   BART (Bidirectional and Auto-Regressive Transformers)
 
 +   Types of Tokens:
 
+    https://www.turingpost.com/p/tokentaxonomy
+
     Tokens are the basic units of text that an LLM processes. 
         Depending on how text is split, 
         there are different types of tokens:
@@ -4746,6 +4757,14 @@ $   BART (Bidirectional and Auto-Regressive Transformers)
         Final generated text is presented as the output to the user.
 
 
++   LLM products overview
+    •   ChatGPT     https://chatgpt.com/    
+    •   Gemini      https://gemini.google.com/
+    •   Claude      https://claude.com/
+    •   LLaMA       https://dev.meta.ai/llama
+    •   Mistral     https://mistral.ai/
+
+
 $   LLM :: ChatGPT 
     https://chatgpt.com/
 
@@ -4801,6 +4820,7 @@ $   LLM :: ChatGPT
 
 $   LLM :: LLaMA
     https://de.wikipedia.org/wiki/LLaMA-Sprachmodell
+    https://dev.meta.ai/llama/models/llama-4
 
     Das LLaMA (Large Language Model Meta AI) von Meta ist ein 
         sogenanntes Großes Sprachmodell, 
@@ -4991,6 +5011,8 @@ $   LLM :: Mistral_AI
 === m:  [5.3]   Prompt Engineering Techniques
     v:  [5.5]
 
+    https://www.promptingguide.ai/techniques
+
     Prompt Engineering is the process of designing 
         clear, structured, and effective inputs (prompts) 
         to guide a Large Language Model (LLM) 
@@ -5030,7 +5052,6 @@ $   LLM :: Mistral_AI
         *   Fast and easy to implement.
         *   Suitable for straightforward tasks.
         *   Leverages the model's existing knowledge.
-
 
     2.  Few-Shot prompting
 
@@ -5287,6 +5308,7 @@ $   LLM :: Mistral_AI
         https://openai.com/de-DE/gpt-5/
     
     •   Gemini 1.5 Pro
+        https://www.mindstudio.ai/models/gemini-1-5-pro
    
     •   Microsoft Copilot 
         https://www.microsoft.com/de-de/copilot
@@ -5297,8 +5319,9 @@ $   LLM :: Mistral_AI
     •   Llama 3.1
         Open-Source-KI
         https://ollama.com/library/llama3
+        https://ollama.com/library/llama4
      
-    •   Mistral Large 2
+    •   Mistral Large 2 LeChat
         https://docs.mistral.ai/models/mistral-large-2-0-24-07
       
     •   Grok 2
@@ -5333,6 +5356,20 @@ $   LLM :: Mistral_AI
         https://en.wikipedia.org/wiki/Stable_Diffusion
         Text-to-image generation, 
             image editing, artistic content creation
+
++   Comprehensive :: Multimodal AI Models
+    •   Claude 3.5          https://www.anthropic.com/
+    •   Ernie 4.0           https://aimode.co/model/ernie-4/
+    •   Gemini 1.5 Pro      https://www.mindstudio.ai/models/gemini-1-5-pro
+    •   Grok 2              https://grok.com/
+    •   GPT-5               https://openai.com/de-DE/gpt-5/
+    •   Kosmos 2.0          https://huggingface.co/papers/2306.14824
+    •   Qwen 2-VL           https://chat.qwen.ai/   
+    •   Llama 4             https://ollama.com/library/llama4
+    •   Microsoft Copilot   https://www.microsoft.com/de-de/copilot   
+    •   Mistral Large       https://mistral.ai
+    •   Stable Difusion     https://stability.ai/stable-imageion
+
 
     
 === m:  [5.6]   Use Cases
@@ -6653,7 +6690,9 @@ $   DevOps
         Azure Machine Learning provide cloud-native 
             monitoring integrated with their respective 
             MLOps ecosystems.
-
+        https://aws.amazon.com/de/sagemaker/ai/
+        https://docs.aws.amazon.com/de_de/sagemaker/latest/dg/model-monitor.html
+        
     *   Domino Data Lab and 
         Censius offer enterprise-grade monitoring, 
             governance, and AI observability features.
@@ -6941,6 +6980,14 @@ such as hallucinations, outdated knowledge,
 enterprise AI applications, 
 intelligent assistants, and knowledge management systems.
 
+products:
+    https://www.elastic.co/cloud/serverless
+    https://www.progress.com/agentic-rag
+
+
+RAG Explained For Beginners
+https://www.youtube.com/watch?v=_HQ2H_0Ayy0
+https://learn.kodekloud.com/
 
 === m:  [8.1]   RAG Architecture and Components
 
@@ -7016,7 +7063,6 @@ This module covers:
             The client submits a question to the RAG framework.
 
     Step 2: Semantic Retrieval
-
             *   The framework converts the query into an 
                 embedding and performs a semantic search on the 
                 vector database.
@@ -7025,7 +7071,6 @@ This module covers:
                 indexed original and newly added documents.
 
     Step 3: Prompt Augmentation
-
             *   The retrieved context is combined with 
                 the user's query to create an augmented prompt.
             *   The prompt is sent to the Large Language Model (LLM).
@@ -7116,7 +7161,7 @@ This module covers:
         of Retrieval-Augmented Generation (RAG) systems. 
     Embeddings convert textual information into numerical vectors 
         that capture semantic meaning, 
-        while vector databases store and retrieve these vectors 
+    while vector databases store and retrieve these vectors 
         efficiently to enable fast and accurate semantic search. 
 
 
@@ -7180,6 +7225,20 @@ This module covers:
         vectors based on semantic closeness, 
         making it an essential component of RAG systems.
 
++   Indexing Methods 
+
+    •   FLAT 
+        https://vizlearn.in/gen_ai/flat_index.html
+   
+    •   Inverted File Index (IVF) 
+    https://www.velodb.io/glossary/inverted-file-index-in-vector-similarity-search
+
+    •   HNSW    Hierarchical Navigable Small World
+        https://www.pinecone.io/learn/series/faiss/hnsw/
+
+    •   Product Quantization (PQ)
+        https://www.pinecone.io/learn/series/faiss/product-quantization/
+    
 +   Functions of a Vector Database
 
     *   Stores Vector Embeddings: 
@@ -7246,7 +7305,16 @@ This module covers:
     resulting in more accurate, 
         context-aware, and reliable AI-generated responses.
 
-=== s:  [8.3]   Advanced Chunking
++   survey
+    •   Advanced Chunking{"Stückwerk"}
+        https://futureagi.com/blog/advanced-chunking-techniques-for-rag/
+    •   HyDE (Hypothetical Document Embeddings)
+        https://emergent.sh/glossary/hypothetical-document-embeddings
+    •   GraphRAG
+        https://www.ibm.com/de-de/think/topics/graphrag
+
+    
+=== s:  [8.3]   Advanced Chunking{"Stückwerk"}
 
 +   ~ is the process of intelligently dividing 
         large documents into meaningful and context-preserving chunks 
@@ -7254,6 +7322,12 @@ This module covers:
     Better chunking improves retrieval accuracy by 
         ensuring that relevant information remains together.
 
++   language.en "Chunking" 
+    is the process of grouping smaller pieces of information into 
+        larger, 
+    meaningful units (or breaking large information into smaller, 
+    manageable parts) 
+    to make it easier to remember, process, or organize.
 
 +   Process of ~
 
@@ -7300,7 +7374,8 @@ This module covers:
 
 
 === s:  [8.3]   HyDE (Hypothetical Document Embeddings)
-
+    https://emergent.sh/glossary/hypothetical-document-embeddings
+   
 +   ~ is an advanced retrieval technique in which the 
     LLM first generates a hypothetical answer 
         or document for the user's query. 
@@ -7322,7 +7397,7 @@ This module covers:
     from the vector database.
 
 
-=== s:  [8.3]   GraphRAG:
+=== s:  [8.3]   GraphRAG
 
 +   GraphRAG extends traditional RAG by incorporating knowledge 
         graphs to capture relationships between entities 
@@ -7358,8 +7433,7 @@ This module covers:
     *   Response Delivery: 
         The generated response is returned to the user.
 
-+   Advantages of GraphRAG over Traditional RAG:
-
++   Advantages of GraphRAG over Traditional RAG
     While Traditional RAG relies on semantic similarity, 
         GraphRAG enhances retrieval by incorporating entity 
         relationships and graph structures. 
@@ -7385,7 +7459,6 @@ This module covers:
         It evaluates the retrieval and generation components 
         by using LLMs and embedding models instead of 
     relying solely on human-annotated reference answers.
-
 
 
 +   Hauptfunktionen von Ragas
@@ -8992,8 +9065,6 @@ Case Study 1:
     of autonomous AI agents designed to execute 
     end-to-end tasks across sales, service, marketing, 
     and operational workflows within the Salesforce ecosystem
-
-
 
 
 Case Study 2:

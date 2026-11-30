@@ -9067,8 +9067,6 @@ Case Study 1:
     and operational workflows within the Salesforce ecosystem
 
 
-
-
 Case Study 2:
     Title: Accelerating Enterprise Knowledge Work with 
         "Adept's Multi-Agent Research System"
@@ -9279,6 +9277,10 @@ This module covers:
         https://crfm.stanford.edu/helm/
 
     •   OpenAI Evals
+        Evals is a framework for evaluating LLMs and LLM systems, 
+            and an open-source registry of benchmarks.   
+        https://openai.com/
+        https://github.com/openai/evals
 
     •   RAGAS 
         Ragas is a library that helps you move from "vibe checks" 
@@ -9299,8 +9301,9 @@ This module covers:
             evaluating and red-teaming LLM apps.    
         https://www.promptfoo.dev/docs/intro/
 
-    •   LamgSmith 
+    •   LangSmith 
         https://eu.smith.langchain.com/
+        
 
 === m:  [11.2]  Bias Detection, Fairness, and Explainability
 
