@@ -135,6 +135,9 @@
     m:  [12.3]  Evaluation and Project Presentation
     m:  [12.4]  Deliverables
 
+•   Module 13: misc
+
+
 ===============================================================================
 Module 1: Cloud Fundamentals
 ===============================================================================
@@ -1117,7 +1120,8 @@ url:    https://de.wikipedia.org/wiki/Deep_Learning                 * key:DL
 
     •   Creates perspective 
         AI can analyze information from different viewpoints and 
-            generate structured understanding or insights. 
+            generate structured understanding or 
+                insights{"Einblick/Überblick"}. 
 
     •   Understands language and its nuances 
         It processes human language, 
@@ -3463,6 +3467,28 @@ This module covers:
     to improve efficiency, innovation, and business outcomes.
 
 
++   Kubernetes (oft als K8s abgekürzt) 
+    https://en.wikipedia.org/wiki/Kubernetes
+
+    Kubernetes (/ˌk(j)uːbərˈnɛtɪs, -ˈneɪtɪs, -ˈneɪtiːz, -ˈnɛtiːz/), 
+        also known as K8s, is an open-source container orchestration system 
+    for automating software deployment, 
+        scaling, and management.[3][4] 
+    Originally designed by Google, 
+        the project is now maintained by a worldwide community of contributors, 
+    and the trademark is held by the Cloud Native Computing Foundation.
+    
+    ~ ist ein Open-Source-System 
+    zur automatisierten Bereitstellung, Skalierung und Verwaltung 
+        von Container-Anwendungen 
+    (z. B. Docker- oder Podman-Container) über mehrere Server hinweg.
+    Während eine Container-Engine wie 
+        Docker oder Podman 
+    einen einzelnen Container auf einem Rechner ausführt, 
+    steuert Kubernetes ganze Flotten von Containern 
+        auf vielen physischen oder virtuellen Maschinen 
+    als einen einzigen logischen Verbund (Cluster).
+
 
 === m:  [4.1]   Managed AI/ML Platforms
 
@@ -5487,7 +5513,7 @@ Module 6: Cloud with Generative AI and LLM Models
     *   API gateways
 
 $   REST 
-    https://de.wikipedia.org/wiki/Representational_State_Transfer
+    https://en.wikipedia.org/wiki/REST
     Representational State Transfer (abgekürzt REST) ist ein 
         Paradigma für die Softwarearchitektur von 
     verteilten Systemen, insbesondere für Webservices. 
@@ -8411,7 +8437,28 @@ Module 10:  Agentic AI on Cloud
 ===============================================================================
 
 
++   url AI Agents
+    https://en.wikipedia.org/wiki/AI_agent
 
++   examples: 
+    •   Siri
+        https://en.wikipedia.org/wiki/Siri
+        https://www.apple.com/apple-intelligence/
+    •   Alexa 
+        https://en.wikipedia.org/wiki/Amazon_Alexa
+        https://alexa.amazon.com/about
+    •   GPT-3 
+        https://en.wikipedia.org/wiki/GPT-3
+        https://openai.com/index/openai-api/
+    •   Claude
+        https://en.wikipedia.org/wiki/Claude_(AI)
+        https://www.anthropic.com/
+
++   protocol 
+    •   MCP 
+        https://en.wikipedia.org/wiki/Model_Context_Protocol
+        https://modelcontextprotocol.io/
+    
 === m:  [10.1]  AI Agents Fundamentals
 
 
@@ -9059,12 +9106,24 @@ $   AI Framework :: Semantic Kernel
 Case Study 1:
     Title: Transforming Customer Relationship Management with 
         "Salesforce Agentforce"
-    https://www.salesforce.com/de/agentforce/
 
-+   Salesforce Agentforce is Salesforce’s suite 
-    of autonomous AI agents designed to execute 
-    end-to-end tasks across sales, service, marketing, 
-    and operational workflows within the Salesforce ecosystem
++   Salesforce Agentforce 
+    https://www.salesforce.com/de/agentforce/
+        is Salesforce’s suite 
+            of autonomous AI agents designed to execute 
+        end-to-end tasks across sales, service, marketing, 
+    and operational workflows within the Salesforce ecosystem.
+    >>> Agentforce ist eine KI-Agent-Plattform, 
+        die rund um die Uhr autonome Unterstützung für Unternehmen 
+        bietet.
+        Verabschieden Sie sich von steifen Chatbots und Wartezeiten. 
+        Setzen Sie Agents überall dort ein, 
+            wo Kunden interagieren: 
+                im Internet, am Telefon oder in Apps. 
+        Lassen Sie Ihre Mitarbeiter tun, 
+            was sie am besten können – und überlassen Sie Agentforce den Rest.
+    <<< .
+
 
 
 Case Study 2:
@@ -9852,7 +9911,6 @@ This module covers:
         Monitoring, Incident response, Backup procedures, 
             Disaster recovery, Logging, Change management
 
-
 === m:  [11.6]  Use Cases
 
 1.  Title: Safe Deployment of AI in Regulated Environments
@@ -10208,6 +10266,34 @@ Deliverables for the project are:
     and future enhancement roadmap.
 
 
++   Company Flipkart
+    https://en.wikipedia.org/wiki/Flipkart
+    https://www.flipkart.com/
+    Flipkart Internet Private Limited is an Indian 
+        e-commerce company, headquartered in Bengaluru.
+    The company initially focused on online book sales 
+        before expanding into other product categories such as 
+    consumer electronics, 
+            fashion, 
+            home essentials, 
+            groceries, and lifestyle products.[5][6] 
+    Since 2018, Walmart has held a controlling stake in the company.
+
++   Google Kubernetes Engines (GKE)
+    https://cloud.google.com/kubernetes-engine
+
+
+===============================================================================
+Module 13: misc
+===============================================================================
+
++   Incident management is the structured process of 
+        identifying, analyzing, 
+            logging, and resolving unplanned interruptions 
+            or reductions in the quality of an IT service 
+                or business operation. 
+    Its primary goal is to restore normal service operation as 
+        quickly as possible and minimize adverse impacts on business operations
 
 
 .
