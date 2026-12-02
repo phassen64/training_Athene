@@ -174,6 +174,24 @@ m:  K1: Cloud Grundsätze
 	hybrid ~ 	->	mix private&public
 	multi~		->	meherere Anbieter
 
+$   Cloud Computing Deployment Models
+
+    •   private 
+        https://en.wikipedia.org/wiki/Cloud_computing#Private_cloud
+
+    •   public 
+        https://en.wikipedia.org/wiki/Cloud_computing#Public   
+
+    •   community 
+        https://en.wikipedia.org/wiki/Community_cloud
+
+    •   hybrid 
+        https://en.wikipedia.org/wiki/Cloud_computing#Hybrid
+
+    •   multi
+        https://en.wikipedia.org/wiki/Multicloud
+
+          
 >>>	K1.08:	Hybrid Cloud 
 		ist eine IT-Umgebung, 
 	die eine private Infrastruktur (Private Cloud oder lokale Server) mit 
@@ -195,6 +213,7 @@ m:  K1: Cloud Grundsätze
 
 
 +	Community Cloud 
+    https://en.wikipedia.org/wiki/Community_cloud
 		ist eine gemeinsame Cloud-Infrastruktur, 
 		die von mehreren Organisationen oder Unternehmen 
 		    mit ähnlichen Interessen, 
@@ -211,6 +230,7 @@ m:  K1: Cloud Grundsätze
 		beteiligten Organisationen oder einen externen Dienstleister erfolgen.
 
 >>>	K1.09:	multi-cloud
+    https://en.wikipedia.org/wiki/Multicloud
 	Die Nutzung von Cloud-Diensten verschiedener Anbieter 
 		(z. B. AWS und Google Cloud gleichzeitig), 
 	um sich nicht an einen einzigen Provider zu binden und 

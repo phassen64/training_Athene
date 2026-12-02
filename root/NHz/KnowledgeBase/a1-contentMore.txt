@@ -156,7 +156,10 @@ Module 1: Cloud Fundamentals
         and on-demand infrastructure, platforms, 
         and software without investing heavily in physical hardware.
 
++   Cloud Computing
+    https://en.wikipedia.org/wiki/Cloud_computing
     https://de.wikipedia.org/wiki/Cloud_Computing
+    https://en.wikipedia.org/wiki/Cloud-computing_comparison
 
 
 ### !date:<2026-10-20>:Di
@@ -197,9 +200,33 @@ Module 1: Cloud Fundamentals
         •   lower infrastructure costs 
         •   improved collaboration
 
-+   Cloud Computin Models Overview 
++   Cloud Computing Models Overview 
+    The NIST cloud computing model defines 
+        how on-demand computing resources are provisioned, 
+        managed, and consumed over a network. 
+    It separates cloud architecture into three core service models, 
+        four deployment models, and five essential characteristics.
+    https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-145.pdf
+    •   On-Premises
+    •   IaaS 
+    •   PaaS 
+    •   SaaS 
+    •   FaaS 
+
+
++   On-premises software  
+    https://en.wikipedia.org/wiki/On-premises_software
+    On-premises software (abbreviated to on-prem, 
+        and often written as "on-premise")[1] is installed 
+            and runs on computers on the premises of the person 
+    or organization using the software, 
+        rather than at a remote facility such as a server farm or cloud. 
+    On-premises software is sometimes referred to as "shrinkwrap" software, 
+        and off-premises software is commonly 
+        called "software as a service" ("SaaS") or "cloud computing".
 
 +   Infrastructure as a Service (IaaS)
+    https://en.wikipedia.org/wiki/Infrastructure_as_a_service
 
     •   IaaS provides 
              on-demand virtual servers, 
@@ -219,6 +246,7 @@ Module 1: Cloud Fundamentals
 
 
 +   Platform as a Services (PaaS)
+    https://en.wikipedia.org/wiki/Platform_as_a_service
 
     •   PaaS provides a Managed Environment for: 
         testing, developing, deploying, managing applications
@@ -234,6 +262,7 @@ Module 1: Cloud Fundamentals
             https://www.heroku.com/
 
 +   Software as a Services (SaaS)
+    https://en.wikipedia.org/wiki/Software_as_a_service
 
     •   SaaS delivers applications over the internet, 
         typically through a subscription model.
@@ -256,9 +285,11 @@ Module 1: Cloud Fundamentals
             https://www.salesforce.com/
                 
 
-+   Serverless Computing and Functions as a Service 
-    Function as a Service (FaaS)
-     
++   Function as a Service (FaaS)
+    https://en.wikipedia.org/wiki/Function_as_a_service
+
+    Serverless Computing and Functions as a Service 
+    
     +   run applications without managing servers
         automated 
         automatic provisioning 
@@ -271,6 +302,34 @@ Module 1: Cloud Fundamentals
             https://azure.microsoft.com/en-us/products/functions
         Google Cloud Functions
             https://cloud.google.com/functions
+
+$   Serverless Computing 
+    Core ComponentsServerless architectures divide into 
+        two primary service models:
+    
+    •   Function as a Service (FaaS): 
+        Event-driven, stateless code snippets that spin up in 
+            ephemeral containers when triggered 
+            (e.g., by an HTTP request, database update, or message queue) 
+        and terminate once execution finishes. 
+        Examples include 
+            AWS Lambda, 
+            Azure Functions, and Google Cloud Functions.   
+    
+    •   Backend as a Service (BaaS): 
+        Third-party managed services that replace custom server-side components, 
+            such as authentication, cloud databases, object storage, 
+            and notification engines. 
+        Examples include 
+            Firebase, Auth0, and Amazon DynamoDB.
+         
+    •   Serverless Containers: 
+        A hybrid model — such as 
+            >   "Google Cloud Run" and 
+            >   "AWS Fargate" — 
+        that packages full container images and 
+            scales them down to zero when idle, 
+        offering greater runtime flexibility than standard FaaS.   
 
 +   Comparing Cloud Comparing Models 
     
@@ -384,6 +443,55 @@ Module 1: Cloud Fundamentals
             https://en.wikipedia.org/wiki/Amazon_DynamoDB   
             access for high-performance applications
 
+    >   Data Warehouse
+        https://en.wikipedia.org/wiki/Data_warehouse
+    
+    >   in-memory database  IMDb or 
+        https://en.wikipedia.org/wiki/In-memory_database
+    
+           
+$   Database as a Service / DBaaS
+
+    Database Services (oft als Database as a Service / DBaaS) sind 
+        verwaltete Datenbankangebote in der Cloud oder 
+        in hybriden Umgebungen, 
+    bei denen der Anbieter Einrichtung, 
+        Patches, Backups, Skalierung und Hochverfügbarkeit übernimmt.
+
+    Wichtige Kategorien und Anbieter
+
+    +   Große Cloud-Anbieter:
+        •   AWS Databases: 
+                Relationale, NoSQL-, In-Memory- und 
+                Vektordatenbanken sowie serverlose Optionen.
+        •   Microsoft Azure: 
+            Bietet unter anderem Azure SQL, 
+                Cosmos DB, verwaltetes PostgreSQL/MySQL sowie Redis.
+        •   Google Cloud: 
+            Umfasst unter anderem Cloud SQL, 
+                AlloyDB for PostgreSQL, Spanner, 
+                    Bigtable und Firestore.
+        •   Oracle: 
+            Verwaltete Datenbankdienste mit automatischen 
+                Backups, Skalierung und Sicherheitsfunktionen.
+
+    +   Europäische und DSGVO-fokussierte Anbieter:
+        •   IONOS CLOUD DBaaS: 
+            Gemanagte MySQL-, PostgreSQL- und 
+                MongoDB-Instanzen mit Fokus auf DSGVO, IT-Grundschutz und C5.
+        •   Exoscale DBaaS: 
+            Europäische, DSGVO-konforme Open-Source-Datenbanken 
+            (u. a. PostgreSQL, MySQL, OpenSearch, Valkey, Kafka, ClickHouse).
+        •   PlusServer: 
+            Verwaltete Datenbankdienste in der deutschen 
+                Cloud inklusive Wartung, Monitoring und Backups.
+
+    +   Hybrid- und On-Premises-Plattformen:
+        • Nutanix Database Service: 
+            DBaaS-Plattform für On-Premises- und 
+                Hybrid-Cloud-Umgebungen mit Lifecycle-Management 
+                für SQL-, NoSQL- und Vektordatenbanken
+
 +   Amazon Aurora {SQL Database}
     https://en.wikipedia.org/wiki/Amazon_Aurora
     Aurora is available as part of the 
@@ -426,7 +534,8 @@ Module 1: Cloud Fundamentals
 
 === m:  [1.3]   Identity and Access Management (IAM)
 
-url:    https://de.wikipedia.org/wiki/Identit%C3%A4tsmanagement
++   IAM
+    https://en.wikipedia.org/wiki/Identity_and_access_management
 
 ~   controls access to cloud resources and actions 
 
@@ -559,8 +668,7 @@ $   fault vs error vs failure
         key difference:    
             Cause (Static / Latent)
         example:
-            A programmer writes '>' instead of '>=' 
-            in a conditional loop.
+        =>  A programmer writes '>' instead of '>=' in a conditional loop.
     
     •   error    
         definition:
@@ -569,8 +677,7 @@ $   fault vs error vs failure
         key difference:
             Manifestation (Dynamic)
         example:
-            A variable holds a value of 10 
-                when it should be 11.
+        =>  A variable holds a value of '10' when it should be '11'.
 
     •   failure 
         definition:
@@ -579,8 +686,8 @@ $   fault vs error vs failure
         key difference:
             Effect (External Result)
         example:
-            The application crashes or produces an 
-                incorrect final total on screen.
+        =>  The application 'crashes' or produces an 
+                incorrect 'final total' on screen.
 
 $   error vs defect vs bug bs fault vs failure
     https://www.geeksforgeeks.org/software-testing/software-testing-bug-vs-defect-vs-error-vs-fault-vs-failure/
@@ -628,6 +735,7 @@ $   Content Delivery Network (CDN)
         support sustainable cloud growth
 
 $   FinOps    
+    https://www.ibm.com/de-de/think/topics/finops
     FinOps (Financial Operations) is an operational framework 
         and cultural practice that brings 
         financial accountability to the variable 
@@ -636,7 +744,6 @@ $   FinOps
         and business teams to collaborate 
         on data-driven spending decisions 
         to maximize cloud business value.
-    https://www.ibm.com/de-de/think/topics/finops
      
 +   FinOps Lifecycle
     •   inform - for costs visibility
@@ -778,15 +885,19 @@ $   Emerging Technologies
             Analytics
             AI            
         Core Infrasturcture 
-            EC2 Virtual Servers 
-            S3  Scalable Storage 
-            RDS Managed Databases           
+            AWS EC2 Virtual Servers 
+            AWS S3  Scalable Storage 
+            AWS RDS Managed Databases           
         AI & ML services 
-            Sagemaker -> ML 
-            Bedrock -> Generative AI 
+            AWS Sagemaker -> ML 
+            AWS Bedrock -> Generative AI 
             Rekognition -> image analysis 
             Comprehend -> Text Analytics
         
++   AWS Bedrock
+    Die Plattform für die Entwicklung generativer KI-Anwendungen 
+        und -Agenten im Produktionsmaßstab.
+    https://aws.amazon.com/de/bedrock/            
 
 =   Microsoft Azure (AZ)
     https://azure.microsoft.com/de-de
@@ -814,6 +925,21 @@ $   Emerging Technologies
         Azure OpenAI Service 
         Azure Cognitivce Services
 
++   Azure SQL Database
+    https://azure.microsoft.com/de-de/products/azure-sql/database           
+    Azure SQL Database is a fully managed Platform-as-a-Service (PaaS) 
+        relational database engine built on the 
+    Microsoft SQL Server engine. 
+    Microsoft manages the underlying infrastructure, 
+        OS patching, software upgrades, high availability, 
+        and automated backups, 
+    allowing developers to focus on data modeling, queries, 
+    and performance optimization.
+
++   Azure Machine Learning 
+    https://azure.microsoft.com/en-us/products/machine-learning
+    Use an enterprise-grade AI service for the end-to-end 
+        machine learning (ML)     lifecycle.
 
 =   Google Cloud Platform (GCP)
     https://cloud.google.com
@@ -842,6 +968,11 @@ $   Emerging Technologies
         Cloud Vision AI -> Image Analysis 
         Cloud Natural Language AI -> Text Understanding
 
++   Google Vertex AI W
+    https://cloud.google.com/products/gemini-enterprise-agent-platform/notebooks
+
++   Google Cloud Vision AI 
+    https://cloud.google.com/vision
         
 +   Comparison of Major Cloud AI Platforms (aws|Azure|GCP)...
     
@@ -3544,21 +3675,23 @@ This module covers:
 
 +   Amazon Sage Maker
     https://aws.amazon.com/de/sagemaker/
+
     Amazon SageMaker ist eine von Amazon Web Services (AWS) 
         bereitgestellte, 
         vollständig verwaltete Cloud-Plattform für 
         maschinelles Lernen (Machine Learning, ML) und 
         künstliche Intelligenz (KI).    
+    
     Kernfunktionen und Bestandteile
     •   Amazon SageMaker AI: 
         Ermöglicht das Erstellen, 
-        Trainieren, Anpassen und Bereitstellen 
-        von Machine-Learning-Modellen 
-        sowie Basismodellen (Foundation Models) mit verwalteter Infrastruktur.
-        Amazon SageMaker Data and AI Governance: 
+            Trainieren, Anpassen und Bereitstellen 
+            von Machine-Learning-Modellen 
+            sowie Basismodellen (Foundation Models) mit verwalteter Infrastruktur.
+    •   Amazon SageMaker Data and AI Governance: 
             Bietet Sicherheits-, Verwaltungs- und Kontrollfunktionen für Daten und KI-Modelle im Unternehmensmaßstab.
 
-    •   Intro:
+    >   Intro:
         https://www.youtube.com/watch?v=mzkHGEyAPEw
    
 +   Figure 4.3: Key Features of Amazon SageMaker
@@ -10296,6 +10429,9 @@ Module 13: misc
         quickly as possible and minimize adverse impacts on business operations
 
 
-.
++   Alpha Zero 
+    https://de.wikipedia.org/wiki/AlphaZero
+    https://de.wikipedia.org/wiki/DeepMind
+
 
 
