@@ -1129,7 +1129,7 @@ $   Kubernet YAML
 
 
 $   Ansible 
-    https://www.redhat.com/en/ansible-collaborative/   
+    https://www.redhat.com/en/ansible-collaborative
     Ansible is an open-source Infrastructure as Code (IaC) and 
         configuration management tool 
         that automates cloud provisioning, 
@@ -1566,7 +1566,7 @@ url:    https://de.wikipedia.org/wiki/Deep_Learning                 * key:DL
     
 +   Numpy 
 
-    url:    https://numpy.org/   
+    url:    https://numpy.org
 
     ~   supports multidimensional arrays
     •   Mathematical and statistical operations

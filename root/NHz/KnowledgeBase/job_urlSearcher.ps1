@@ -1,6 +1,6 @@
 <#
     ***************************************************************************
-    name:   url.searcher                    DTM: [2026-11-23]
+    name:   url.searcher                    DTM: [2026-12-07]
     ***************************************************************************
 
     description:
@@ -42,6 +42,11 @@
     organization:
         •   mATe64 UG
 
+    history:
+        •   2026-09-01  v1.0.0      initial version
+        •   2026-11-23  v1.0.1      update
+        •   2026-12-07  v1.0.2      !CRQ-261207:1.replaceUrl
+                                    !CRQ-261207:2.endingUrlLetter
 #>
 
 #
@@ -230,6 +235,15 @@ function f_mod_main([int] $p_iLine) {
         $a = $s.Split(' ')
         $s = $a[0]
 
+        #   replace known url's     # !CRQ-261207:1.replaceUrl
+        if ($s.StartsWith($C_sUrlWikipedia__de)) {
+            $s = $s.Replace($C_sUrlWikipedia__de, $C_sUrlWikipedia__en)
+        }
+        #   sometimes url lines ends like 'https://xyz/'
+        if ($s.EndsWith($C_cSepUrlLetter)) {
+            $s = $s.Substring(0, $s.Length - 1)     # !CRQ-261207:2.endingUrlLetter
+        }
+
         $aMatchLine += $s
 
     }
@@ -286,16 +300,20 @@ Set-Variable -Name C_sColor_result  -Value 'Cyan'
 
 #   s:  const.else
 $C_cSepDirectoryPath    =   '\'
+$C_cSepUrlLetter        =   '/'     #    inside url, not in filePath
 
+#   s:  replace
+$C_sUrlWikipedia__de    = 'https://de.wikipedia.org/'
+$C_sUrlWikipedia__en    = 'https://en.wikipedia.org/'
 
 #   s:  manager
 if ($o_usage) {
     $iDelay = 2 * $p_iDelay
-    $bRc = f_mod_usage(__LINE__)
+    $global:bRc = f_mod_usage(__LINE__)
 }
 elseif ($o_perform) {
     $iDelay = $p_iDelay
-    $bRc = f_mod_main(__LINE__)
+    $global:bRc = f_mod_main(__LINE__)
 }
 
 #   s:  delay

@@ -134,8 +134,9 @@ https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Unternehmen_der_Welt
     Sitz: Austin, Texas
     Mitarbeiterzahl	125.665 (31.12.2024)[1]
     Umsatz 97,690 Mrd. US-Dollar (2024)[1]
-    https://de.wikipedia.org/wiki/Elon_Musk * CEO
+    https://de.wikipedia.org/wiki/Elon_Musk     *   CEO
     https://de.wikipedia.org/wiki/Tesla,_Inc.
+    https://en.wikipedia.org/wiki/Nikola_Tesla  *   inventor   
     https://www.tesla.com/
 
 +   Thomas Reuters
