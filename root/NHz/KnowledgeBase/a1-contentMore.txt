@@ -4765,7 +4765,7 @@ $   BART (Bidirectional and Auto-Regressive Transformers)
 
 --- s:  [5.3].Tokenization
 --- v:  [5.3].Tokenization
-
+    https://de.wikipedia.org/wiki/Tokenisierung
 
 +   Tokenization:
     ~ is the process of breaking down raw text into 
@@ -5181,7 +5181,7 @@ $   LLM :: Mistral_AI
 
 +   Importance of Prompt Engineering:
     *   Improves accuracy of responses
-    *   Reduces ambiguity and errors
+    *   Reduces ambiguity{"Mehrdeutigkeit"} and errors
     *   Saves time by getting better results in one attempt
     *   Helps tailor outputs for specific project needs
 
